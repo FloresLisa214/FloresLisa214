@@ -1,16 +1,13 @@
-## Hi there 👋
+# Greetings, I'm FloresLisa214 📝
 
-<!--
-**FloresLisa214/FloresLisa214** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud engineer · Mandarin & Latvian
 
-Here are some ideas to get you started:
+Curious developer, occasional writer. Haskell • plants • Finnish native, Indonesian speaker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**About me:** Cloud engineer · Dart.
+
+**Tech I use:** Python & Flask, TypeScript & Node.js, R, JavaScript & Node.js, Scala, JavaScript & React
+
+**Right now:** Exploring performance; Learning Julia and C#; Building a home lab setup.
+
+Have a good one!
